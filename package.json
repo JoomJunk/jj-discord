@@ -22,6 +22,6 @@
     "postcss-easy-import": "^4.0.0",
     "postcss-mixins": "^9.0.1",
     "postcss-nested": "^9.0.0",
-    "terser": "^5.14.2"
+    "terser": "^5.51.3"
   }
 }
